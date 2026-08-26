@@ -2172,7 +2172,7 @@ body.high-contrast {
       <div class="gitem-media">
         <!-- Video fills entire tile -->
         <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('3wjn99jApec', event)">
-          <img src="https://img.youtube.com/vi/3wjn99jApec/mqdefault.jpg" alt="Mother's Day Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+          <img src="https://img.youtube.com/vi/3wjn99jApec/mqdefault.jpg" alt="Mother's Day Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
           <div class="gvideo-play">
             <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
             <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Mother's Day Celebration</div>
@@ -2190,9 +2190,7 @@ body.high-contrast {
     <!-- TO ADD PHOTOS: add <div class="gphoto-rows"> with <div class="gphoto-row"> children inside gitem-media -->
     <!-- TO ADD VIDEOS: add <div class="gvideo-row"> with gvideo-thumb items inside gitem-media -->
     <!-- See Tile 1 (Autism Awareness Day) as the reference example -->
-    <!-- TILE — Community Service Award: Dr Anita Chaudhary -->
-    <!-- 4 photos: replace src="" values below with actual photo paths -->
-    <!-- 1 video: replace VIDEO_ID with YouTube video ID -->
+    <!-- TILE — Community Service Award: Dr Anita Chaudhary (4 photos) -->
     <div class="gitem" data-cat="annual" onclick="">
       <div class="gitem-media">
         <div class="gphoto-rows">
@@ -2205,22 +2203,26 @@ body.high-contrast {
             <div class="gphoto"><img src="photos/events/Award4.jpeg" alt="Community Service Award - Dr Anita Chaudhary 4"></div>
           </div>
         </div>
-        <div class="gvideo-row">
-          <div class="gvideo-thumb" onclick="openVideo('mnwzf5xG_I0', event)">
-            <img src="https://img.youtube.com/vi/mnwzf5xG_I0/mqdefault.jpg" alt="Community Service Award Video">
-            <div class="gvideo-play">
-              <div class="gvideo-play-btn">▶</div>
-              <div class="gvideo-play-label">Award Ceremony</div>
-            </div>
+      </div>
+      <span class="gphoto-count">📷 4</span>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
+        <div class="goverlay-meta">ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Community Service Award Video -->
+    <div class="gitem" data-cat="annual" onclick="openVideo('mnwzf5xG_I0', event)">
+      <div class="gitem-media">
+        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('mnwzf5xG_I0', event)">
+          <img src="https://img.youtube.com/vi/mnwzf5xG_I0/mqdefault.jpg" alt="Community Service Award Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
+          <div class="gvideo-play">
+            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
+            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Award Ceremony Video</div>
           </div>
         </div>
-        <div class="gplaceholder-new" id="placeholder-tile4">
-          <div class="gph-icon">🏅</div>
-          <div class="gph-title">Community Service Award</div>
-          <div class="gph-hint">Dr Anita Chaudhary · Add 4 photos &amp; video</div>
-        </div>
       </div>
-      <span class="gphoto-count">📷 4 · 🎬 1</span>
       <div class="goverlay">
         <div class="goverlay-zoom">🔍</div>
         <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
@@ -2234,7 +2236,7 @@ body.high-contrast {
     <div class="gitem" data-cat="rakshabandhan" onclick="openVideo('Buzgu3CZuJo', event)">
       <div class="gitem-media">
         <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('Buzgu3CZuJo', event)">
-          <img src="https://img.youtube.com/vi/Buzgu3CZuJo/mqdefault.jpg" alt="Rakshabandhan Celebrations" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+          <img src="https://img.youtube.com/vi/Buzgu3CZuJo/mqdefault.jpg" alt="Rakshabandhan Celebrations" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
           <div class="gvideo-play">
             <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
             <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Rakshabandhan Video</div>
@@ -2253,23 +2255,6 @@ body.high-contrast {
       </div>
     </div>
 
-    <!-- TILE — Community Service Award Video -->
-    <div class="gitem" data-cat="annual" onclick="openVideo('mnwzf5xG_I0', event)">
-      <div class="gitem-media">
-        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('mnwzf5xG_I0', event)">
-          <img src="https://img.youtube.com/vi/mnwzf5xG_I0/mqdefault.jpg" alt="Community Service Award Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
-          <div class="gvideo-play">
-            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
-            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Award Ceremony Video</div>
-          </div>
-        </div>
-      </div>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
-        <div class="goverlay-meta">ASFSN, Khatima</div>
-      </div>
-    </div>
 
     <!-- TILE 7A — Republic Day VIDEOS -->
     <div class="gitem" data-cat="republic-day" style="background:#0a0a14;">
