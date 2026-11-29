@@ -1839,6 +1839,264 @@ body.high-contrast {
 </section>
 <div class="divider"></div>
 
+<!-- ── GALLERY ── -->
+<section class="section" id="gallery">
+  <div class="sec-eyebrow" data-en="Our Moments" data-hi="हमारे पल">Our Moments</div>
+  <h2 class="sec-title" data-en="Events &amp; Occasions" data-hi="आयोजन और अवसर">Events &amp; Occasions</h2>
+  <p class="sec-sub" data-en="Photos and videos from our events, activities, and community moments at ASFSN, Khatima." data-hi="ASFSN, खटीमा में हमारे आयोजनों, गतिविधियों और सामुदायिक पलों की फ़ोटो और वीडियो।">Photos and videos from our events, activities, and community moments at ASFSN, Khatima.</p>
+
+  <!-- Filter Tabs -->
+  <div class="gallery-tabs">
+    <button class="gtab active" onclick="filterGallery('all', this)" data-en="All" data-hi="सभी">All</button>
+    <button class="gtab" onclick="filterGallery('autism-day', this)" data-en="🌸 Autism Day" data-hi="🌸 ऑटिज्म दिवस">🌸 Autism Day</button>
+    <button class="gtab" onclick="filterGallery('art', this)" data-en="🎨 Art &amp; Therapy" data-hi="🎨 कला और चिकित्सा">🎨 Art &amp; Therapy</button>
+    <button class="gtab" onclick="filterGallery('workshops', this)" data-en="📚 Workshops" data-hi="📚 कार्यशालाएं">📚 Workshops</button>
+    <button class="gtab" onclick="filterGallery('annual', this)" data-en="🏅 Service Award" data-hi="🏅 सेवा पुरस्कार">🏅 Service Award</button>
+    <button class="gtab" onclick="filterGallery('community', this)" data-en="🤝 Community" data-hi="🤝 समुदाय">🤝 Community</button>
+    <button class="gtab" onclick="filterGallery('rakshabandhan', this)" data-en="🎀 Rakshabandhan" data-hi="🎀 रक्षाबंधन">🎀 Rakshabandhan</button>
+    <button class="gtab" onclick="filterGallery('teachers-day', this)" data-en="🍎 Teacher's Day" data-hi="🍎 शिक्षक दिवस">🍎 Teacher's Day</button>
+    <button class="gtab" onclick="filterGallery('children-day', this)" data-en="🧒 Children's Day" data-hi="🧒 बाल दिवस">🧒 Children's Day</button>
+    <button class="gtab" onclick="filterGallery('republic-day', this)" data-en="🇮🇳 Republic Day" data-hi="🇮🇳 गणतंत्र दिवस">🇮🇳 Republic Day</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery-grid" id="galleryGrid">
+
+    <!-- TILE 1A — Autism Awareness Day PHOTOS (Featured Large 2x2) -->
+    <div class="gitem featured" data-cat="autism-day" onclick="openLightbox(0)">
+      <div class="gitem-media">
+        <div class="gphoto-rows">
+          <div class="gphoto-row">
+            <div class="gphoto"><img src="photos/events/AutAwa1.jpeg" alt="Autism Awareness Day 2026 - 1"></div>
+            <div class="gphoto"><img src="photos/events/AutAwa2.jpeg" alt="Autism Awareness Day 2026 - 2"></div>
+            <div class="gphoto"><img src="photos/events/AutAwa3.jpeg" alt="Autism Awareness Day 2026 - 3"></div>
+          </div>
+          <div class="gphoto-row">
+            <div class="gphoto"><img src="photos/events/AutAwa4.jpeg" alt="Autism Awareness Day 2026 - 4"></div>
+            <div class="gphoto"><img src="photos/events/AutAwa5.jpeg" alt="Autism Awareness Day 2026 - 5"></div>
+            <div class="gphoto"><img src="photos/events/AutAwa6.jpeg" alt="Autism Awareness Day 2026 - 6"></div>
+          </div>
+        </div>
+      </div>
+      <span class="gphoto-count">📷 6</span>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Autism Awareness Day 2026 — Photos</div>
+        <div class="goverlay-meta">ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE 1B — Autism Awareness Day VIDEOS -->
+    <div class="gitem" data-cat="autism-day" style="background:#0a0a14;">
+      <div class="gvideo-tile">
+        <div class="gvt-header">
+          <span class="gvt-icon">🎬</span>
+          <span class="gvt-title">Autism Awareness Day — Videos</span>
+        </div>
+        <div class="gvt-list">
+          <div class="gvideo-thumb" onclick="openVideo('shZjWXPoUZo', event)">
+            <img src="https://img.youtube.com/vi/shZjWXPoUZo/mqdefault.jpg" alt="Awareness Video 1">
+            <div class="gvideo-play">
+              <div class="gvideo-play-btn">▶</div>
+              <div class="gvideo-play-label">Awareness Video 1</div>
+            </div>
+          </div>
+          <div class="gvideo-thumb" onclick="openVideo('tyBIi99xkqE', event)">
+            <img src="https://img.youtube.com/vi/tyBIi99xkqE/mqdefault.jpg" alt="Awareness Video 2">
+            <div class="gvideo-play">
+              <div class="gvideo-play-btn">▶</div>
+              <div class="gvideo-play-label">Awareness Video 2</div>
+            </div>
+          </div>
+        </div>
+        <div class="gvt-hint">Click to open in YouTube ↗</div>
+      </div>
+    </div>
+
+    <!-- TILE — Teacher's Day Celebrations -->
+    <div class="gitem" data-cat="teachers-day" onclick="openVideo('nYFuxbYiuCQ', event)">
+      <div class="gitem-media">
+        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('nYFuxbYiuCQ', event)">
+          <img src="https://img.youtube.com/vi/nYFuxbYiuCQ/mqdefault.jpg" alt="Teacher's Day Celebrations" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
+          <div class="gvideo-play">
+            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
+            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Teacher's Day Celebration</div>
+          </div>
+        </div>
+      </div>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🍎</div>
+        <div class="goverlay-title">Teacher's Day Celebrations</div>
+        <div class="goverlay-meta">September 5 · ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Art Exhibition -->
+    <div class="gitem" data-cat="art" onclick="">
+      <div class="gitem-media">
+        <div class="gphoto-rows">
+          <div class="gphoto-row">
+            <div class="gphoto"><img src="photos/events/art1.jpeg" alt="Art Exhibition 1"></div>
+            <div class="gphoto"><img src="photos/events/art2.jpeg" alt="Art Exhibition 2"></div>
+          </div>
+        </div>
+      </div>
+      <span class="gphoto-count">📷 2</span>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Art Exhibition: Colours of My World</div>
+        <div class="goverlay-meta">September 2026 · ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Mother's Day Celebration -->
+    <div class="gitem" data-cat="community" onclick="openVideo('3wjn99jApec', event)">
+      <div class="gitem-media">
+        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('3wjn99jApec', event)">
+          <img src="https://img.youtube.com/vi/3wjn99jApec/mqdefault.jpg" alt="Mother's Day Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
+          <div class="gvideo-play">
+            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
+            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Mother's Day Celebration</div>
+          </div>
+        </div>
+      </div>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Mother's Day Celebration</div>
+        <div class="goverlay-meta">May 2026 · ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Community Service Award: Dr Anita Chaudhary (4 photos) -->
+    <div class="gitem" data-cat="annual" onclick="">
+      <div class="gitem-media">
+        <div class="gphoto-rows">
+          <div class="gphoto-row">
+            <div class="gphoto"><img src="photos/events/Award1.jpeg" alt="Community Service Award - Dr Anita Chaudhary 1"></div>
+            <div class="gphoto"><img src="photos/events/Award2.jpeg" alt="Community Service Award - Dr Anita Chaudhary 2"></div>
+          </div>
+          <div class="gphoto-row">
+            <div class="gphoto"><img src="photos/events/Award3.jpeg" alt="Community Service Award - Dr Anita Chaudhary 3"></div>
+            <div class="gphoto"><img src="photos/events/Award4.jpeg" alt="Community Service Award - Dr Anita Chaudhary 4"></div>
+          </div>
+        </div>
+      </div>
+      <span class="gphoto-count">📷 4</span>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
+        <div class="goverlay-meta">ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Community Service Award Video -->
+    <div class="gitem" data-cat="annual" onclick="openVideo('mnwzf5xG_I0', event)">
+      <div class="gitem-media">
+        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('mnwzf5xG_I0', event)">
+          <img src="https://img.youtube.com/vi/mnwzf5xG_I0/mqdefault.jpg" alt="Community Service Award Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
+          <div class="gvideo-play">
+            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
+            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Award Ceremony Video</div>
+          </div>
+        </div>
+      </div>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
+        <div class="goverlay-meta">ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Children's Day Celebrations -->
+    <div class="gitem" data-cat="children-day" onclick="openVideo('S_kIwmgY2Ic', event)">
+      <div class="gitem-media">
+        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('S_kIwmgY2Ic', event)">
+          <img src="https://img.youtube.com/vi/S_kIwmgY2Ic/mqdefault.jpg" alt="Children's Day Celebrations" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
+          <div class="gvideo-play">
+            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
+            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Children's Day Celebration</div>
+          </div>
+        </div>
+      </div>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🧒</div>
+        <div class="goverlay-title">Children's Day Celebrations</div>
+        <div class="goverlay-meta">November 14 · ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Rakshabandhan Celebrations -->
+    <div class="gitem" data-cat="rakshabandhan" onclick="openVideo('Buzgu3CZuJo', event)">
+      <div class="gitem-media">
+        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('Buzgu3CZuJo', event)">
+          <img src="https://img.youtube.com/vi/Buzgu3CZuJo/mqdefault.jpg" alt="Rakshabandhan Celebrations" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
+          <div class="gvideo-play">
+            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
+            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Rakshabandhan Video</div>
+          </div>
+        </div>
+      </div>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Rakshabandhan Celebrations</div>
+        <div class="goverlay-meta">August 2026 · ASFSN, Khatima</div>
+      </div>
+    </div>
+
+    <!-- TILE — Republic Day VIDEOS -->
+    <div class="gitem" data-cat="republic-day" style="background:#0a0a14;">
+      <div class="gvideo-tile">
+        <div class="gvt-header">
+          <span class="gvt-icon">🎬</span>
+          <span class="gvt-title">Republic Day — Videos</span>
+        </div>
+        <div class="gvt-list">
+          <div class="gvideo-thumb" onclick="openVideo('Xti3BKDj-NY', event)">
+            <img src="https://img.youtube.com/vi/Xti3BKDj-NY/mqdefault.jpg" alt="Republic Day Video 1">
+            <div class="gvideo-play">
+              <div class="gvideo-play-btn">▶</div>
+              <div class="gvideo-play-label">Republic Day Video 1</div>
+            </div>
+          </div>
+          <div class="gvideo-thumb" onclick="openVideo('TyBj2yeCQLs', event)" style="background:linear-gradient(135deg,#1A237E,#3949AB);">
+            <img src="https://img.youtube.com/vi/TyBj2yeCQLs/maxresdefault.jpg" alt="Republic Day Video 2"
+                 onerror="this.style.display='none'">
+            <div class="gvideo-play">
+              <div class="gvideo-play-btn">▶</div>
+              <div class="gvideo-play-label">Republic Day Video 2</div>
+            </div>
+          </div>
+        </div>
+        <div class="gvt-hint">Click to open in YouTube ↗</div>
+      </div>
+    </div>
+
+    <!-- TILE — Republic Day PHOTO -->
+    <div class="gitem" data-cat="republic-day" onclick="openLightbox(6)">
+      <div class="gitem-media">
+        <div class="gphoto-rows">
+          <div class="gphoto-row">
+            <div class="gphoto"><img src="photos/events/Republicdayphoto1.jpeg" alt="Republic Day 2026 - ASFSN Khatima"></div>
+          </div>
+        </div>
+      </div>
+      <span class="gphoto-count">📷 1</span>
+      <div class="goverlay">
+        <div class="goverlay-zoom">🔍</div>
+        <div class="goverlay-title">Republic Day Celebration 2026</div>
+        <div class="goverlay-meta">ASFSN, Khatima</div>
+      </div>
+    </div>
+
+  </div><!-- /gallery-grid -->
+
+  <div class="gallery-more">
+    <button class="btn-outline-white" data-en="📷 View Full Photo Archive →" data-hi="📷 पूरा फ़ोटो संग्रह देखें →">📷 View Full Photo Archive →</button>
+  </div>
+
+</section>
+<div class="divider"></div>
+
 <!-- ── EVENTS ── -->
 <section class="section" id="events">
   <div class="sec-eyebrow" data-en="Community Calendar" data-hi="सामुदायिक कैलेंडर">Community Calendar</div>
@@ -1847,7 +2105,7 @@ body.high-contrast {
   <div class="events-layout">
     <div class="events-list">
       <div class="event-row">
-        <div class="ev-date"><div class="ev-day">02</div><div class="ev-mon">May</div></div>
+        <div class="ev-date"><div class="ev-day">01</div><div class="ev-mon">Dec</div></div>
         <div>
           <div class="ev-title" data-en="Community Discussion and Activity" data-hi="सामुदायिक चर्चा और गतिविधि">Community Discussion and Activity</div>
           <div class="ev-title-hi" data-en="सामुदायिक चर्चा और गतिविधि" data-hi="Community Discussion and Activity">सामुदायिक चर्चा और गतिविधि</div>
@@ -1856,7 +2114,7 @@ body.high-contrast {
         </div>
       </div>
       <div class="event-row">
-        <div class="ev-date"><div class="ev-day">09</div><div class="ev-mon">May</div></div>
+        <div class="ev-date"><div class="ev-day">09</div><div class="ev-mon">Dec</div></div>
         <div>
           <div class="ev-title" data-en="Art Exhibition: Colours of My World" data-hi="कला प्रदर्शनी: मेरी दुनिया के रंग">Art Exhibition: Colours of My World</div>
           <div class="ev-title-hi" data-en="कला प्रदर्शनी: मेरी दुनिया के रंग" data-hi="Art Exhibition: Colours of My World">कला प्रदर्शनी: मेरी दुनिया के रंग</div>
@@ -1865,7 +2123,7 @@ body.high-contrast {
         </div>
       </div>
       <div class="event-row">
-        <div class="ev-date"><div class="ev-day">16</div><div class="ev-mon">May</div></div>
+        <div class="ev-date"><div class="ev-day">15</div><div class="ev-mon">Dec</div></div>
         <div>
           <div class="ev-title" data-en="Parent Workshop" data-hi="अभिभावक कार्यशाला">Parent Workshop</div>
           <div class="ev-title-hi" data-en="अभिभावक कार्यशाला" data-hi="Parent Workshop">अभिभावक कार्यशाला</div>
@@ -1874,7 +2132,7 @@ body.high-contrast {
         </div>
       </div>
       <div class="event-row">
-        <div class="ev-date"><div class="ev-day">23</div><div class="ev-mon">May</div></div>
+        <div class="ev-date"><div class="ev-day">22</div><div class="ev-mon">Dec</div></div>
         <div>
           <div class="ev-title" data-en="Sibling Support Circle – Monthly Meetup" data-hi="भाई-बहन सहायता मंडल – मासिक मिलन">Sibling Support Circle – Monthly Meetup</div>
           <div class="ev-title-hi" data-en="भाई-बहन सहायता मंडल – मासिक मिलन" data-hi="Sibling Support Circle – Monthly Meetup">भाई-बहन सहायता मंडल – मासिक मिलन</div>
@@ -1883,7 +2141,7 @@ body.high-contrast {
         </div>
       </div>
       <div class="event-row">
-        <div class="ev-date"><div class="ev-day">30</div><div class="ev-mon">May</div></div>
+        <div class="ev-date"><div class="ev-day">29</div><div class="ev-mon">Dec</div></div>
         <div>
           <div class="ev-title" data-en="Teacher Training: Autism in the Classroom" data-hi="शिक्षक प्रशिक्षण: कक्षा में ऑटिज्म">Teacher Training: Autism in the Classroom</div>
           <div class="ev-title-hi" data-en="शिक्षक प्रशिक्षण: कक्षा में ऑटिज्म" data-hi="Teacher Training: Autism in the Classroom">शिक्षक प्रशिक्षण: कक्षा में ऑटिज्म</div>
@@ -1894,16 +2152,15 @@ body.high-contrast {
     </div>
     <div>
       <div class="ev-sidebar-card mini-cal">
-        <h4 data-en="September 2026" data-hi="मई 2026">September 2026</h4>
+        <h4 data-en="December 2026" data-hi="दिसंबर 2026">December 2026</h4>
         <div class="cal-head"><span></span></div>
         <div class="cal-grid">
           <div class="cal-dn">S</div><div class="cal-dn">M</div><div class="cal-dn">T</div><div class="cal-dn">W</div><div class="cal-dn">T</div><div class="cal-dn">F</div><div class="cal-dn">S</div>
-          <div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d">1</div><div class="cal-d ev">2</div><div class="cal-d">3</div><div class="cal-d">4</div><div class="cal-d">5</div>
+          <div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d ev">1</div><div class="cal-d">2</div><div class="cal-d">3</div><div class="cal-d">4</div><div class="cal-d">5</div>
           <div class="cal-d">6</div><div class="cal-d">7</div><div class="cal-d">8</div><div class="cal-d ev">9</div><div class="cal-d">10</div><div class="cal-d">11</div><div class="cal-d">12</div>
-          <div class="cal-d">13</div><div class="cal-d">14</div><div class="cal-d">15</div><div class="cal-d ev">16</div><div class="cal-d">17</div><div class="cal-d">18</div><div class="cal-d">19</div>
-          <div class="cal-d">20</div><div class="cal-d">21</div><div class="cal-d">22</div><div class="cal-d ev">23</div><div class="cal-d">24</div><div class="cal-d">25</div><div class="cal-d">26</div>
-          <div class="cal-d">27</div><div class="cal-d">28</div><div class="cal-d">29</div><div class="cal-d ev">30</div><div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d em"></div>
-          <div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d em"></div><div class="cal-d em"></div>
+          <div class="cal-d">13</div><div class="cal-d">14</div><div class="cal-d ev">15</div><div class="cal-d">16</div><div class="cal-d">17</div><div class="cal-d">18</div><div class="cal-d">19</div>
+          <div class="cal-d">20</div><div class="cal-d">21</div><div class="cal-d ev">22</div><div class="cal-d">23</div><div class="cal-d">24</div><div class="cal-d">25</div><div class="cal-d">26</div>
+          <div class="cal-d">27</div><div class="cal-d">28</div><div class="cal-d ev">29</div><div class="cal-d">30</div><div class="cal-d">31</div><div class="cal-d em"></div><div class="cal-d em"></div>
         </div>
         <p style="font-size:0.68rem;color:var(--ink-soft);margin-top:0.75rem;">🔴 Event day</p>
       </div>
@@ -2051,257 +2308,7 @@ body.high-contrast {
 </section>
 <div class="divider"></div>
 
-<!-- ── GALLERY ── -->
-<section class="section" id="gallery">
-  <div class="sec-eyebrow" data-en="Our Moments" data-hi="हमारे पल">Our Moments</div>
-  <h2 class="sec-title" data-en="Events &amp; Occasions" data-hi="आयोजन और अवसर">Events &amp; Occasions</h2>
-  <p class="sec-sub" data-en="Photos and videos from our events, activities, and community moments at ASFSN, Khatima." data-hi="ASFSN, खटीमा में हमारे आयोजनों, गतिविधियों और सामुदायिक पलों की फ़ोटो और वीडियो।">Photos and videos from our events, activities, and community moments at ASFSN, Khatima.</p>
 
-  <!-- Filter Tabs -->
-  <div class="gallery-tabs">
-    <button class="gtab active" onclick="filterGallery('all', this)" data-en="All" data-hi="सभी">All</button>
-    <button class="gtab" onclick="filterGallery('autism-day', this)" data-en="🌸 Autism Day" data-hi="🌸 ऑटिज्म दिवस">🌸 Autism Day</button>
-    <button class="gtab" onclick="filterGallery('art', this)" data-en="🎨 Art &amp; Therapy" data-hi="🎨 कला और चिकित्सा">🎨 Art &amp; Therapy</button>
-    <button class="gtab" onclick="filterGallery('workshops', this)" data-en="📚 Workshops" data-hi="📚 कार्यशालाएं">📚 Workshops</button>
-    <button class="gtab" onclick="filterGallery('annual', this)" data-en="🏅 Service Award" data-hi="🏅 सेवा पुरस्कार">🏅 Service Award</button>
-    <button class="gtab" onclick="filterGallery('community', this)" data-en="🤝 Community" data-hi="🤝 समुदाय">🤝 Community</button>
-    <button class="gtab" onclick="filterGallery('rakshabandhan', this)" data-en="🎀 Rakshabandhan" data-hi="🎀 रक्षाबंधन">🎀 Rakshabandhan</button>
-    <button class="gtab" onclick="filterGallery('republic-day', this)" data-en="🇮🇳 Republic Day" data-hi="🇮🇳 गणतंत्र दिवस">🇮🇳 Republic Day</button>
-  </div>
-
-  <!-- Gallery Grid -->
-  <div class="gallery-grid" id="galleryGrid">
-
-    <!-- ══════════════════════════════════════════════════════
-         HOW TO ADD PHOTOS TO EACH TILE:
-         1. Put photos in your photos/events/ folder on GitHub
-         2. Find the tile you want (by its comment label below)
-         3. Replace the <div class="gplaceholder-new"> block with:
-            For 1 photo:
-              <div class="gitem-photos count-1">
-                <div class="gphoto"><img src="photos/events/your-photo.jpg" alt="description"></div>
-              </div>
-            For 2 photos:
-              <div class="gitem-photos count-2">
-                <div class="gphoto"><img src="photos/events/photo1.jpg" alt="..."></div>
-                <div class="gphoto"><img src="photos/events/photo2.jpg" alt="..."></div>
-              </div>
-            For 3 photos:
-              <div class="gitem-photos count-3">
-                <div class="gphoto"><img src="photos/events/photo1.jpg" alt="..."></div>
-                <div class="gphoto"><img src="photos/events/photo2.jpg" alt="..."></div>
-                <div class="gphoto"><img src="photos/events/photo3.jpg" alt="..."></div>
-              </div>
-            For 4 photos: count-4, For 5+ photos: count-5
-         4. Add <span class="gphoto-count">📷 N photos</span> to show count badge
-    ══════════════════════════════════════════════════════ -->
-
-    <!-- TILE 1A — Autism Awareness Day PHOTOS (Featured Large 2x2) -->
-    <div class="gitem featured" data-cat="autism-day" onclick="openLightbox(0)">
-      <div class="gitem-media">
-        <div class="gphoto-rows">
-          <div class="gphoto-row">
-            <div class="gphoto"><img src="photos/events/AutAwa1.jpeg" alt="Autism Awareness Day 2026 - 1"></div>
-            <div class="gphoto"><img src="photos/events/AutAwa2.jpeg" alt="Autism Awareness Day 2026 - 2"></div>
-            <div class="gphoto"><img src="photos/events/AutAwa3.jpeg" alt="Autism Awareness Day 2026 - 3"></div>
-          </div>
-          <div class="gphoto-row">
-            <div class="gphoto"><img src="photos/events/AutAwa4.jpeg" alt="Autism Awareness Day 2026 - 4"></div>
-            <div class="gphoto"><img src="photos/events/AutAwa5.jpeg" alt="Autism Awareness Day 2026 - 5"></div>
-            <div class="gphoto"><img src="photos/events/AutAwa6.jpeg" alt="Autism Awareness Day 2026 - 6"></div>
-          </div>
-        </div>
-      </div>
-      <span class="gphoto-count">📷 6</span>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Autism Awareness Day 2026 — Photos</div>
-        <div class="goverlay-meta">ASFSN, Khatima</div>
-      </div>
-    </div>
-
-    <!-- TILE 1B — Autism Awareness Day VIDEOS -->
-    <div class="gitem" data-cat="autism-day" style="background:#0a0a14;">
-      <div class="gvideo-tile">
-        <div class="gvt-header">
-          <span class="gvt-icon">🎬</span>
-          <span class="gvt-title">Autism Awareness Day — Videos</span>
-        </div>
-        <div class="gvt-list">
-          <div class="gvideo-thumb" onclick="openVideo('shZjWXPoUZo', event)">
-            <img src="https://img.youtube.com/vi/shZjWXPoUZo/mqdefault.jpg" alt="Awareness Video 1">
-            <div class="gvideo-play">
-              <div class="gvideo-play-btn">▶</div>
-              <div class="gvideo-play-label">Awareness Video 1</div>
-            </div>
-          </div>
-          <div class="gvideo-thumb" onclick="openVideo('tyBIi99xkqE', event)">
-            <img src="https://img.youtube.com/vi/tyBIi99xkqE/mqdefault.jpg" alt="Awareness Video 2">
-            <div class="gvideo-play">
-              <div class="gvideo-play-btn">▶</div>
-              <div class="gvideo-play-label">Awareness Video 2</div>
-            </div>
-          </div>
-        </div>
-        <div class="gvt-hint">Click to open in YouTube ↗</div>
-      </div>
-    </div>
-
-    <!-- TILE 2 — Art Exhibition -->
-    <!-- TO ADD MORE PHOTOS OR VIDEOS: follow Tile 1 pattern -->
-    <div class="gitem" data-cat="art" onclick="">
-      <div class="gitem-media">
-        <div class="gphoto-rows">
-          <div class="gphoto-row">
-            <div class="gphoto"><img src="photos/events/art1.jpeg" alt="Art Exhibition 1"></div>
-            <div class="gphoto"><img src="photos/events/art2.jpeg" alt="Art Exhibition 2"></div>
-          </div>
-        </div>
-        <!-- Add video strip when ready -->
-      </div>
-      <span class="gphoto-count">📷 2</span>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Art Exhibition: Colours of My World</div>
-        <div class="goverlay-meta">September 2026 · ASFSN, Khatima</div>
-      </div>
-    </div>
-
-    <!-- TILE — Mother's Day Celebration -->
-    <div class="gitem" data-cat="community" onclick="openVideo('3wjn99jApec', event)">
-      <div class="gitem-media">
-        <!-- Video fills entire tile -->
-        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('3wjn99jApec', event)">
-          <img src="https://img.youtube.com/vi/3wjn99jApec/mqdefault.jpg" alt="Mother's Day Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
-          <div class="gvideo-play">
-            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
-            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Mother's Day Celebration</div>
-          </div>
-        </div>
-      </div>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Mother's Day Celebration</div>
-        <div class="goverlay-meta">September 10, 2026 · ASFSN, Khatima</div>
-      </div>
-    </div>
-
-    <!-- TILE — Annual Function -->
-    <!-- TO ADD PHOTOS: add <div class="gphoto-rows"> with <div class="gphoto-row"> children inside gitem-media -->
-    <!-- TO ADD VIDEOS: add <div class="gvideo-row"> with gvideo-thumb items inside gitem-media -->
-    <!-- See Tile 1 (Autism Awareness Day) as the reference example -->
-    <!-- TILE — Community Service Award: Dr Anita Chaudhary (4 photos) -->
-    <div class="gitem" data-cat="annual" onclick="">
-      <div class="gitem-media">
-        <div class="gphoto-rows">
-          <div class="gphoto-row">
-            <div class="gphoto"><img src="photos/events/Award1.jpeg" alt="Community Service Award - Dr Anita Chaudhary 1"></div>
-            <div class="gphoto"><img src="photos/events/Award2.jpeg" alt="Community Service Award - Dr Anita Chaudhary 2"></div>
-          </div>
-          <div class="gphoto-row">
-            <div class="gphoto"><img src="photos/events/Award3.jpeg" alt="Community Service Award - Dr Anita Chaudhary 3"></div>
-            <div class="gphoto"><img src="photos/events/Award4.jpeg" alt="Community Service Award - Dr Anita Chaudhary 4"></div>
-          </div>
-        </div>
-      </div>
-      <span class="gphoto-count">📷 4</span>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
-        <div class="goverlay-meta">ASFSN, Khatima</div>
-      </div>
-    </div>
-
-    <!-- TILE — Community Service Award Video -->
-    <div class="gitem" data-cat="annual" onclick="openVideo('mnwzf5xG_I0', event)">
-      <div class="gitem-media">
-        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('mnwzf5xG_I0', event)">
-          <img src="https://img.youtube.com/vi/mnwzf5xG_I0/mqdefault.jpg" alt="Community Service Award Video" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
-          <div class="gvideo-play">
-            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
-            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Award Ceremony Video</div>
-          </div>
-        </div>
-      </div>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Community Service Award — Dr Anita Chaudhary</div>
-        <div class="goverlay-meta">ASFSN, Khatima</div>
-      </div>
-    </div>
-
-    <!-- TILE — Rakshabandhan Celebrations -->
-    <div class="gitem" data-cat="rakshabandhan" onclick="openVideo('Buzgu3CZuJo', event)">
-      <div class="gitem-media">
-        <div class="gvideo-thumb" style="position:absolute;inset:0;height:100%;width:100%;border-radius:inherit;" onclick="openVideo('Buzgu3CZuJo', event)">
-          <img src="https://img.youtube.com/vi/Buzgu3CZuJo/mqdefault.jpg" alt="Rakshabandhan Celebrations" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;">
-          <div class="gvideo-play">
-            <div class="gvideo-play-btn" style="width:44px;height:44px;font-size:1rem;">▶</div>
-            <div class="gvideo-play-label" style="font-size:0.72rem;margin-top:0.4rem;">Rakshabandhan Video</div>
-          </div>
-        </div>
-      </div>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Rakshabandhan Celebrations</div>
-        <div class="goverlay-meta">September 2026 · ASFSN, Khatima</div>
-      </div>
-    </div>
-
-
-    <!-- TILE 7A — Republic Day VIDEOS -->
-    <div class="gitem" data-cat="republic-day" style="background:#0a0a14;">
-      <div class="gvideo-tile">
-        <div class="gvt-header">
-          <span class="gvt-icon">🎬</span>
-          <span class="gvt-title">Republic Day — Videos</span>
-        </div>
-        <div class="gvt-list">
-          <div class="gvideo-thumb" onclick="openVideo('Xti3BKDj-NY', event)">
-            <img src="https://img.youtube.com/vi/Xti3BKDj-NY/mqdefault.jpg" alt="Republic Day Video 1">
-            <div class="gvideo-play">
-              <div class="gvideo-play-btn">▶</div>
-              <div class="gvideo-play-label">Republic Day Video 1</div>
-            </div>
-          </div>
-          <div class="gvideo-thumb" onclick="openVideo('TyBj2yeCQLs', event)" style="background:linear-gradient(135deg,#1A237E,#3949AB);">
-            <img src="https://img.youtube.com/vi/TyBj2yeCQLs/maxresdefault.jpg" alt="Republic Day Video 2" 
-                 onerror="this.style.display='none'">
-            <div class="gvideo-play">
-              <div class="gvideo-play-btn">▶</div>
-              <div class="gvideo-play-label">Republic Day Video 2</div>
-            </div>
-          </div>
-        </div>
-        <div class="gvt-hint">Click to open in YouTube ↗</div>
-      </div>
-    </div>
-
-    <!-- TILE 7B — Republic Day PHOTO -->
-    <div class="gitem" data-cat="republic-day" onclick="openLightbox(6)">
-      <div class="gitem-media">
-        <div class="gphoto-rows">
-          <div class="gphoto-row">
-            <div class="gphoto"><img src="photos/events/Republicdayphoto1.jpeg" alt="Republic Day 2026 - ASFSN Khatima"></div>
-          </div>
-        </div>
-      </div>
-      <span class="gphoto-count">📷 1</span>
-      <div class="goverlay">
-        <div class="goverlay-zoom">🔍</div>
-        <div class="goverlay-title">Republic Day Celebration 2026</div>
-        <div class="goverlay-meta">ASFSN, Khatima</div>
-      </div>
-    </div>
-
-  </div><!-- /gallery-grid -->
-
-  <div class="gallery-more">
-    <button class="btn-outline-white" data-en="📷 View Full Photo Archive →" data-hi="📷 पूरा फ़ोटो संग्रह देखें →">📷 View Full Photo Archive →</button>
-  </div>
-
-
-</section>
 
 <!-- ── LIGHTBOX ── -->
 <div class="lightbox" id="lightbox" onclick="closeLightboxOutside(event)">
